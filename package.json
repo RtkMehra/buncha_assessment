@@ -1,0 +1,11 @@
+{
+  "name": "communication-aggregator",
+  "version": "1.0.0",
+  "description": "Root package",
+  "scripts": {
+    "test:flow": "node test_flow.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.2"
+  }
+}
